@@ -1,0 +1,136 @@
+/* Importando uma fonte mais fofa do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    
+    /* Fundo Rosa Pastel */
+    background-color: #ffe6f2;
+    
+    /* Adicionando Flores e Corações no Fundo (Usando Emojis) */
+    background-image: 
+        radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1px),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Ctext y='1em' font-size='35'%3E🌸%3C/text%3E%3Ctext x='50' y='2.5em' font-size='25'%3E💖%3C/text%3E%3Ctext x='10' y='3.5em' font-size='30'%3E🌺%3C/text%3E%3Ctext x='60' y='1.5em' font-size='20'%3E✨%3C/text%3E%3C/svg%3E");
+    background-size: 100px 100px, 150px 150px;
+    background-position: 0 0, 30px 30px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.9); /* Branco semi-transparente */
+    padding: 3rem;
+    border-radius: 30px;
+    
+    /* Borda Rosa Vibrante e Sombra Rosa */
+    border: 4px solid #ff66b2;
+    box-shadow: 0 10px 25px rgba(255, 102, 178, 0.3);
+    
+    text-align: center;
+    backdrop-filter: blur(5px); /* Efeito de vidro desfocado */
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorando o topo do container com brilho */
+.container::before {
+    content: '✨💖✨';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive; /* Fonte manuscrita */
+    color: #ff1a8c;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.8);
+}
+
+.display {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: #fff0f7;
+    border-radius: 50px; /* Bordas bem redondas */
+    color: #cc0066;
+    border: 2px dashed #ffb3d9;
+    
+    /* Sombra interna para dar profundidade */
+    box-shadow: inset 0 2px 5px rgba(255, 102, 178, 0.2);
+    letter-spacing: 1px;
+}
+
+/* Container para os botões ficarem lado a lado */
+.button-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 1rem 1.8rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Botão Gerar - Rosa Vibrante com Brilho */
+#generate-btn {
+    background: linear-gradient(45deg, #ff66b2, #ff1a8c);
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 26, 140, 0.4);
+}
+
+#generate-btn:hover {
+    background: linear-gradient(45deg, #ff1a8c, #ff66b2);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 26, 140, 0.6);
+}
+
+#generate-btn::before {
+    content: '🌸';
+}
+
+/* Botão Copiar - Rosa Pastel */
+#copy-btn {
+    background-color: #ffb3d9;
+    color: #cc0066;
+    border: 2px solid #ff66b2;
+}
+
+#copy-btn:hover {
+    background-color: #ff99cc;
+    transform: translateY(-3px);
+}
+
+#copy-btn::before {
+    content: '📋';
+}
+
+/* Efeito ao clicar em qualquer botão */
+button:active {
+    transform: translateY(-1px) scale(1);
+}
